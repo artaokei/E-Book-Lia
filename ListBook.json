@@ -1,81 +1,35 @@
 {
-    "baca-1": {
-        title: "SEMENTARA",
-        cover: "https://files.catbox.moe/u69rqb.png",
-        desc: "Tentang pertemuan pertama.",
-        pages: [
-`Aku tidak ingat kapan tepatnya Arta menjadi bagian dari hidupku. Yang jelas, sejak saat itu, hari-hariku selalu menyisakan ruang untuknya. Hubungan kami berjalan tanpa banyak penanda. Tidak ada momen besar yang kami rayakan, tidak ada definisi yang kami tetapkan bersama. Semuanya terasa mengalir, dari obrolan yang semakin sering, perhatian yang semakin konsisten, hingga rasa memiliki yang tumbuh tanpa kami sadari. 
-
-Hari-hariku hampir selalu penuh. Pagi dimulai dengan kelas, siang diisi rapat OSIS yang sering melewati jam pulang, lalu malam ditutup dengan tugas yang menumpuk. Arta biasanya muncul di sela-sala itu, tidak pernah benar-benar menuntut, tapi selalu ada.
-
-https://files.catbox.moe/1bo3ak.jpg
-
-"Rapat lagi?" tanyanya suatu sore.
-"Iya," balasku sambil berjalan menuju ruang OSIS. "Kayaknya lama."
-"Capek nggak?"
-Aku berhenti sebentar membaca pesan itu.
-"Capek," tulisku jujur. "Tapi harus."
-"Oke," balasnya. "Jangan lupa makan."
-
-Perhatian-perhatian kecil seperti itu yang membuatku bertahan. Arta tidak pernah memintaku memilih antara dia atau tanggung jawabku. Tapi di situlah letak masalahnya karena tidak meminta, aku sering mengira semuanya baik-baik saja.`,
-            `Tentang hujan yang membasahi aspal Sudirman,
-dan caramu menatapku di antara riuhnya kota.
-
-Ada sesuatu tentang sore itu yang membuat segalanya terasa berbeda. Mungkin karena hujan, atau mungkin karena caramu berdiri di bawah payung yang sama, menjaga jarak yang sopan namun tetap dekat. Aku ingat betul bagaimana aroma tanah basah bercampur dengan wangi kopi dari kedai di seberang jalan.
-
-"Kamu sering ke sini?" tanyamu sambil menunjuk ke arah kedai.
-"Kadang," jawabku singkat. "Kalau lagi butuh tempat berpikir."
-"Sendirian?"
-"Biasanya."
-
-Kami diam sebentar, mendengarkan derai hujan yang mulai reda. Lalu kau tersenyum, dan tiba-tiba aku merasa dunia berhenti berputar sesaat.`,
-            `Terima kasih sudah bersedia
-mampir di awal ceritaku.
-
-Ini baru permulaan dari perjalanan panjang yang tak tahu ujungnya. Aku menulis ini bukan untuk dikenang, tapi untuk dicatat. Sebagai pengingat bahwa setiap pertemuan punya artinya sendiri, sekalipun hanya sementara.
-
-Mungkin suatu hari nanti, ketika kita sudah berbeda jalan, aku akan membuka kembali halaman ini dan tersenyum. Mengingat bahwa pernah ada seseorang yang dengan sabar menunggu di sela-sela kesibukanku, mengirim pesan singkat di malam hari, dan mengingatkanku untuk makan.
-
-Untuk sekarang, terima kasih telah membaca.`,
-            `Ada momen-momen yang hanya bisa dipahami
-ketika sudah menjadi kenangan.
-
-Waktu terus bergulir, membawa serta segala sesuatu yang pernah kita miliki. Namun, aku belajar bahwa tidak semua yang hilang benar-benar pergi. Beberapa hanya berubah bentuk, menjadi pelajaran, menjadi cerita, menjadi bagian dari diri yang sekarang.
-
-Dan mungkin, itulah yang terpenting dari semua ini: bahwa setiap pertemuan meninggalkan jejak, setiap perpisahan mengajarkan makna, dan setiap kenangan membentuk siapa kita hari ini.`,
-            `Di antara semua kata yang tak terucap,
-ada satu yang paling sering kuingat:
-"Kamu baik-baik saja?"
-
-Pertanyaan sederhana itu selalu muncul di saat yang tepat. Di kala aku lelah, di saat dunia terasa berat, atau ketika senyum mulai sulit ditemukan. Dan entah mengapa, meski hanya tiga kata, itu lebih berarti dari semua pujian dan sanjungan yang pernah kudengar.
-
-Kadang aku bertanya-tanya, apakah kau tahu betapa besar artinya perhatian kecil itu? Atau mungkin itu hanya hal biasa bagimu, seperti bernapas atau berkedip.`,
-            `Akhir cerita belum tentu akhir dari segalanya.
-Kadang, itu hanya jeda sebelum bab baru dimulai.
-
-Dan seperti halaman buku yang harus dibalik, hidup pun demikian. Kita tak bisa terus berada di halaman yang sama, menatap kalimat yang sudah dibaca berulang kali. Harus ada keberanian untuk membalik, meski tak tahu apa yang tertulis di halaman berikutnya.
-
-Mungkin itulah yang sedang kita lakukan sekarang: membalik halaman, melangkah maju, sambil membawa semua yang sudah tertulis sebelumnya.`
-        ]
-    },
-    "baca-2": {
-        title: "ANTARA DUA",
-        cover: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
-        desc: "Tentang jarak yang menguji.",
-        pages: [
-`Jarak itu bukan hanya tentang kilometer yang memisahkan, tapi juga tentang ruang kosong di antara percakapan yang semakin jarang. Aku mulai menyadarinya ketika pesanmu tak lagi datang setiap pagi.`,
-`Malam-malam yang dulu diisi dengan teleponan sampai larut, kini berganti dengan pesan singkat yang kadang tak berbalas sampai esok hari.`,
-`Tapi aku tak mau menyalahkanmu. Mungkin memang begini adanya ketika dua orang tumbuh dengan arah yang berbeda.`
-        ]
-    },
-    "baca-3": {
-        title: "SENYAP",
-        cover: "https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
-        desc: "Tentang keheningan setelahnya.",
-        pages: [
-`Kesunyian itu memiliki bunyinya sendiri. Awalnya hanya bisikan, lalu berubah menjadi gemuruh yang memenuhi setiap sudut ruang.`,
-`Aku belajar bahwa yang paling menyakitkan dari kehilangan bukanlah saat ia pergi, tapi ketika kau menyadari bahwa dirimu telah terbiasa dengan ketiadaannya.`,
-`Dan pada akhirnya, yang tersisa hanyalah cerita-cerita yang tak sempat tersampaikan.`
-        ]
-    }
-};
+  "baca-1": {
+    "title": "SEMENTARA",
+    "cover": "https://files.catbox.moe/u69rqb.png",
+    "desc": "Tentang pertemuan pertama.",
+    "pages": [
+      "Aku tidak ingat kapan tepatnya Arta menjadi bagian dari hidupku. Yang jelas, sejak saat itu, hari-hariku selalu menyisakan ruang untuknya. Hubungan kami berjalan tanpa banyak penanda. Tidak ada momen besar yang kami rayakan, tidak ada definisi yang kami tetapkan bersama. Semuanya terasa mengalir, dari obrolan yang semakin sering, perhatian yang semakin konsisten, hingga rasa memiliki yang tumbuh tanpa kami sadari. \n\nHari-hariku hampir selalu penuh. Pagi dimulai dengan kelas, siang diisi rapat OSIS yang sering melewati jam pulang, lalu malam ditutup dengan tugas yang menumpuk. Arta biasanya muncul di sela-sala itu, tidak pernah benar-benar menuntut, tapi selalu ada.\n\nhttps://files.catbox.moe/1bo3ak.jpg\n\n\"Rapat lagi?\" tanyanya suatu sore.\n\"Iya,\" balasku sambil berjalan menuju ruang OSIS. \"Kayaknya lama.\"\n\"Capek nggak?\"\nAku berhenti sebentar membaca pesan itu.\n\"Capek,\" tulisku jujur. \"Tapi harus.\"\n\"Oke,\" balasnya. \"Jangan lupa makan.\"\n\nPerhatian-perhatian kecil seperti itu yang membuatku bertahan. Arta tidak pernah memintaku memilih antara dia atau tanggung jawabku. Tapi di situlah letak masalahnya karena tidak meminta, aku sering mengira semuanya baik-baik saja.",
+      "Tentang hujan yang membasahi aspal Sudirman,\ndan caramu menatapku di antara riuhnya kota.\n\nAda sesuatu tentang sore itu yang membuat segalanya terasa berbeda. Mungkin karena hujan, atau mungkin karena caramu berdiri di bawah payung yang sama, menjaga jarak yang sopan namun tetap dekat. Aku ingat betul bagaimana aroma tanah basah bercampur dengan wangi kopi dari kedai di seberang jalan.\n\n\"Kamu sering ke sini?\" tanyamu sambil menunjuk ke arah kedai.\n\"Kadang,\" jawabku singkat. \"Kalau lagi butuh tempat berpikir.\"\n\"Sendirian?\"\n\"Biasanya.\"\n\nKami diam sebentar, mendengarkan derai hujan yang mulai reda. Lalu kau tersenyum, dan tiba-tiba aku merasa dunia berhenti berputar sesaat.",
+      "Terima kasih sudah bersedia\nmampir di awal ceritaku.\n\nIni baru permulaan dari perjalanan panjang yang tak tahu ujungnya. Aku menulis ini bukan untuk dikenang, tapi untuk dicatat. Sebagai pengingat bahwa setiap pertemuan punya artinya sendiri, sekalipun hanya sementara.\n\nMungkin suatu hari nanti, ketika kita sudah berbeda jalan, aku akan membuka kembali halaman ini dan tersenyum. Mengingat bahwa pernah ada seseorang yang dengan sabar menunggu di sela-sela kesibukanku, mengirim pesan singkat di malam hari, dan mengingatkanku untuk makan.\n\nUntuk sekarang, terima kasih telah membaca.",
+      "Ada momen-momen yang hanya bisa dipahami\nketika sudah menjadi kenangan.\n\nWaktu terus bergulir, membawa serta segala sesuatu yang pernah kita miliki. Namun, aku belajar bahwa tidak semua yang hilang benar-benar pergi. Beberapa hanya berubah bentuk, menjadi pelajaran, menjadi cerita, menjadi bagian dari diri yang sekarang.\n\nDan mungkin, itulah yang terpenting dari semua ini: bahwa setiap pertemuan meninggalkan jejak, setiap perpisahan mengajarkan makna, dan setiap kenangan membentuk siapa kita hari ini.",
+      "Di antara semua kata yang tak terucap,\nada satu yang paling sering kuingat:\n\"Kamu baik-baik saja?\"\n\nPertanyaan sederhana itu selalu muncul di saat yang tepat. Di kala aku lelah, di saat dunia terasa berat, atau ketika senyum mulai sulit ditemukan. Dan entah mengapa, meski hanya tiga kata, itu lebih berarti dari semua pujian dan sanjungan yang pernah kudengar.\n\nKadang aku bertanya-tanya, apakah kau tahu betapa besar artinya perhatian kecil itu? Atau mungkin itu hanya hal biasa bagimu, seperti bernapas atau berkedip.",
+      "Akhir cerita belum tentu akhir dari segalanya.\nKadang, itu hanya jeda sebelum bab baru dimulai.\n\nDan seperti halaman buku yang harus dibalik, hidup pun demikian. Kita tak bisa terus berada di halaman yang sama, menatap kalimat yang sudah dibaca berulang kali. Harus ada keberanian untuk membalik, meski tak tahu apa yang tertulis di halaman berikutnya.\n\nMungkin itulah yang sedang kita lakukan sekarang: membalik halaman, melangkah maju, sambil membawa semua yang sudah tertulis sebelumnya."
+    ]
+  },
+  "baca-2": {
+    "title": "ANTARA DUA",
+    "cover": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "desc": "Tentang jarak yang menguji.",
+    "pages": [
+      "Jarak itu bukan hanya tentang kilometer yang memisahkan, tapi juga tentang ruang kosong di antara percakapan yang semakin jarang. Aku mulai menyadarinya ketika pesanmu tak lagi datang setiap pagi.",
+      "Malam-malam yang dulu diisi dengan teleponan sampai larut, kini berganti dengan pesan singkat yang kadang tak berbalas sampai esok hari.",
+      "Tapi aku tak mau menyalahkanmu. Mungkin memang begini adanya ketika dua orang tumbuh dengan arah yang berbeda."
+    ]
+  },
+  "baca-3": {
+    "title": "SENYAP",
+    "cover": "https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "desc": "Tentang keheningan setelahnya.",
+    "pages": [
+      "Kesunyian itu memiliki bunyinya sendiri. Awalnya hanya bisikan, lalu berubah menjadi gemuruh yang memenuhi setiap sudut ruang.",
+      "Aku belajar bahwa yang paling menyakitkan dari kehilangan bukanlah saat ia pergi, tapi ketika kau menyadari bahwa dirimu telah terbiasa dengan ketiadaannya.",
+      "Dan pada akhirnya, yang tersisa hanyalah cerita-cerita yang tak sempat tersampaikan."
+    ]
+  }
+}
